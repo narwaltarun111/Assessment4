@@ -1,0 +1,17 @@
+
+body {margin:0;font-family:Poppins, sans-serif;background:#0d0d0d;color:white;}
+.navbar {display:flex;justify-content:space-between;padding:15px;background:black;position:sticky;top:0;}
+.navbar a {color:#ff9933;margin:0 10px;text-decoration:none;}
+.hero {height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#0008,#0008),url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');background-size:cover;}
+.hero h2 {color:#ff9933;font-size:3rem;}
+.btn {background:#ff9933;color:black;padding:10px;margin:5px;text-decoration:none;}
+.btn-outline {border:1px solid #ff9933;padding:10px;color:#ff9933;}
+.cards {display:flex;gap:20px;justify-content:center;padding:40px;}
+.card {background:#1a1a1a;padding:20px;border-radius:10px;transition:.3s;}
+.card:hover {transform:scale(1.05);}
+footer {text-align:center;padding:20px;background:black;}
+
+#chatbot {position:fixed;bottom:20px;right:20px;width:250px;background:#111;border:1px solid #ff9933;}
+#chat-header {background:#ff9933;color:black;padding:5px;text-align:center;}
+#chat-body {height:150px;overflow:auto;padding:5px;font-size:12px;}
+#chat-input {width:100%;border:none;padding:5px;}
